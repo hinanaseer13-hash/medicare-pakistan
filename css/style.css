@@ -192,3 +192,50 @@ footer{
     }
 
 }
+
+.nav-right{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+.nav-buttons{
+    display:flex;
+    gap:10px;
+}
+
+.signin-btn,
+.signup-btn{
+    padding:10px 18px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.signin-btn{
+    background:white;
+    color:#0077b6;
+}
+
+.signin-btn:hover{
+    background:#dff4ff;
+}
+
+.signup-btn{
+    background:#00b4d8;
+    color:white;
+}
+
+.signup-btn:hover{
+    background:#0096c7;
+}
+
+@media(max-width:768px){
+
+    .nav-right{
+        flex-direction:column;
+    }
+
+}

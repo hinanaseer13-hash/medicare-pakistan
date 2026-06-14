@@ -18,3 +18,17 @@ document.getElementById("contactForm")
     alert("Message Sent Successfully!");
 
 });
+
+document.querySelector(".signin-btn")
+.addEventListener("click", function(){
+
+    alert("Sign In Page Coming Soon");
+
+});
+
+document.querySelector(".signup-btn")
+.addEventListener("click", function(){
+
+    alert("Sign Up Page Coming Soon");
+
+});
